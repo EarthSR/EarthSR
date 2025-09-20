@@ -1,4 +1,4 @@
-Hi, Nuttadol Srichok (Earth) — DevOps
+# Hi, Nuttadol Srichok (Earth) — DevOps
 
 - 📍 Bangkok, Thailand (UTC+7)
 - 👀 กำลังมองหา: DevOps (Junior)
@@ -6,7 +6,8 @@ Hi, Nuttadol Srichok (Earth) — DevOps
 
 ---
 
-***About me***
+# About me
+
 สวัสดีครับ ผม Earth สนใจงานสาย DevOps และเทคโนโลยี Cloud พัฒนาทักษะจากการทำโปรเจกต์จริงและการเรียนรู้ด้วยตัวเอง ชอบแก้ปัญหา คิดวิธีเพิ่มประสิทธิภาพระบบ และทำงานร่วมกับทีมให้ส่งงานได้ต่อเนื่อง
 
 เริ่มจากโฮมแลบที่ตั้งเซิร์ฟเวอร์เองบน Ubuntu เพื่อทดลองวางบริการจริง ใช้ **Docker/Compose** จัดการหลายบริการให้ขึ้นพร้อมกัน และเขียน **GitHub Actions** ทำ **CI/CD** สำหรับ build/test/push รวมถึง **autodeployment** เมื่อมีการเปลี่ยนโค้ด ด้านเครือข่ายเคยตั้ง **WireGuard** + **DuckDNS** เพื่อเข้าถึงเครื่องจากภายนอก และใช้ **Nginx reverse proxy** รวมทราฟฟิกเว็บกับ API ใต้โดเมนเดียวกัน
@@ -15,7 +16,7 @@ Hi, Nuttadol Srichok (Earth) — DevOps
 
 ---
 
-***Toolbox***
+# Toolbox
 <div align="left">
 
 <!-- Cloud -->
@@ -52,7 +53,7 @@ Hi, Nuttadol Srichok (Earth) — DevOps
 
 ---
 
-***Projects***
+# Projects 
 1) Telemedicine (Demo) — Docker + Compose + CI/CD
 - แพ็ก **Node.js/Express (JWT)** + **MySQL 8** + **Nginx** ด้วย Docker Compose (แยก `.env` dev/prod)
 - ใส่ **health check** และ log rotation ขั้นต้น
@@ -71,7 +72,7 @@ Hi, Nuttadol Srichok (Earth) — DevOps
 
 ---
 
-***Skills***
+# Skills 
 - **Containers:** Docker, Docker Compose  
 - **CI/CD:** GitHub Actions (cache เบื้องต้น, Trivy scan พื้นฐาน)  
 - **IaC/Cloud:** Terraform (EC2, SG, EBS ระดับเริ่มต้น), AWS EC2/S3 พื้นฐาน  
@@ -82,5 +83,5 @@ Hi, Nuttadol Srichok (Earth) — DevOps
 
 ---
 
-***ตอนนี้กำลังเรียนรู้เพิ่ม***
+# ตอนนี้กำลังเรียนรู้เพิ่ม 
 Kubernetes (workload/ingress), Helm • OpenTelemetry (tracing) • Terraform modules ที่นำกลับมาใช้ซ้ำได้มากขึ้น • AWS cost basics (spot, schedule on/off)
